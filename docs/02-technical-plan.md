@@ -6,21 +6,21 @@ KEEL version one is an installable web app that works fully offline, stores data
 
 ## Recommended stack
 
-| Layer | Choice | Why |
-| --- | --- | --- |
-| Language | TypeScript | One language across UI, data and sync code |
-| UI framework | React + Vite | Fast dev server, huge ecosystem, no server rendering needed for a personal app |
-| Routing | TanStack Router | Type-safe routes for every module's screens |
-| Styling | Tailwind CSS with KEEL design tokens as CSS variables | The design system maps directly to tokens; light and dark come for free |
-| Installable + offline shell | PWA via vite-plugin-pwa | App installs from the browser and opens with no internet |
-| Local database | SQLite in the browser (PowerSync web SDK) | Real SQL queries on the device, data survives reloads |
-| Sync | PowerSync | Syncs local SQLite with Postgres in both directions, queues offline writes |
-| Backend | Supabase (Postgres, Auth, row-level security) | Managed database and sign-in, free tier is enough for one user |
-| Validation | Zod | One schema checks forms, local writes and server data |
-| Dates and repeats | date-fns + rrule | Recurring tasks, routines and reminders |
-| Testing | Vitest (logic) + Playwright (screens, offline mode) | Playwright can simulate going offline |
-| Hosting | Netlify or Vercel (decide after the build) | Static hosting for the web app, free for this size |
-| Phone app (later) | Capacitor wrapping the same web app | Reuses all code, adds real native alarms and notifications |
+| Layer                       | Choice                                                | Why                                                                            |
+| --------------------------- | ----------------------------------------------------- | ------------------------------------------------------------------------------ |
+| Language                    | TypeScript                                            | One language across UI, data and sync code                                     |
+| UI framework                | React + Vite                                          | Fast dev server, huge ecosystem, no server rendering needed for a personal app |
+| Routing                     | TanStack Router                                       | Type-safe routes for every module's screens                                    |
+| Styling                     | Tailwind CSS with KEEL design tokens as CSS variables | The design system maps directly to tokens; light and dark come for free        |
+| Installable + offline shell | PWA via vite-plugin-pwa                               | App installs from the browser and opens with no internet                       |
+| Local database              | SQLite in the browser (PowerSync web SDK)             | Real SQL queries on the device, data survives reloads                          |
+| Sync                        | PowerSync                                             | Syncs local SQLite with Postgres in both directions, queues offline writes     |
+| Backend                     | Supabase (Postgres, Auth, row-level security)         | Managed database and sign-in, free tier is enough for one user                 |
+| Validation                  | Zod                                                   | One schema checks forms, local writes and server data                          |
+| Dates and repeats           | date-fns + rrule                                      | Recurring tasks, routines and reminders                                        |
+| Testing                     | Vitest (logic) + Playwright (screens, offline mode)   | Playwright can simulate going offline                                          |
+| Hosting                     | Netlify or Vercel (decide after the build)            | Static hosting for the web app, free for this size                             |
+| Phone app (later)           | Capacitor wrapping the same web app                   | Reuses all code, adds real native alarms and notifications                     |
 
 ## How it fits together
 
@@ -60,18 +60,18 @@ Rules that keep sync safe:
 
 Every table has: `id` (UUID), `user_id`, `created_at`, `updated_at`, `deleted_at`.
 
-| Table | Key columns | Module |
-| --- | --- | --- |
-| `profiles` | display name, timezone, `default_currency`, week start, time format, theme | Settings |
-| `tasks` | title, notes, status, priority, due date, `project_id`, `parent_id` (subtasks), `rrule` | Todos |
-| `projects` | name, category, pinned, photo | Todos |
-| `events` | title, start, end, all-day, location, `rrule` | Schedule |
-| `routines` + `routine_logs` | name, schedule, steps; one log row per check-in | Routines (later) |
-| `reminders` | `item_type`, `item_id`, `remind_at`, `rrule`, snoozed until | Shared |
-| `alarms` | label, time, days, sound, enabled | Alarms |
-| `tags` + `item_tags` | tag name and color; tag on any item | Shared |
-| `item_links` | from item, to item | Shared |
-| `accounts`, `transactions`, `budgets` | `amount_minor` (integer), `currency` (ISO code), category, date | Finances (second) |
+| Table                                 | Key columns                                                                             | Module            |
+| ------------------------------------- | --------------------------------------------------------------------------------------- | ----------------- |
+| `profiles`                            | display name, timezone, `default_currency`, week start, time format, theme              | Settings          |
+| `tasks`                               | title, notes, status, priority, due date, `project_id`, `parent_id` (subtasks), `rrule` | Todos             |
+| `projects`                            | name, category, pinned, photo                                                           | Todos             |
+| `events`                              | title, start, end, all-day, location, `rrule`                                           | Schedule          |
+| `routines` + `routine_logs`           | name, schedule, steps; one log row per check-in                                         | Routines (later)  |
+| `reminders`                           | `item_type`, `item_id`, `remind_at`, `rrule`, snoozed until                             | Shared            |
+| `alarms`                              | label, time, days, sound, enabled                                                       | Alarms            |
+| `tags` + `item_tags`                  | tag name and color; tag on any item                                                     | Shared            |
+| `item_links`                          | from item, to item                                                                      | Shared            |
+| `accounts`, `transactions`, `budgets` | `amount_minor` (integer), `currency` (ISO code), category, date                         | Finances (second) |
 
 Money is an **integer in minor units plus a currency code** (49900 + INR = ₹499.00), never a float.
 

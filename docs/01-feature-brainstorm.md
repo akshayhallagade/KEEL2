@@ -13,27 +13,27 @@ KEEL is a personal life hub: every module writes into one shared timeline, and a
 
 ## Modules
 
-| Module | Core features | Later features | Plan |
-| --- | --- | --- | --- |
-| Todos | Tasks, due dates, priorities, projects, recurring tasks, subtasks | Kanban, natural-language entry, Pomodoro | V1 |
-| Schedule | Day, week, month views, events, tasks on time slots | Calendar sync, time blocking | V1 |
-| Alarms and reminders | Reminders on tasks and events, recurring alarms, snooze | Location reminders, smart wake-up | V1 |
-| Finances | Expenses, income, categories, budget, recurring bills | Statement import, savings goals, investments, EMIs, split bills | Second |
-| Books and reading | Library, page progress, notes and highlights | Yearly goal, ISBN scan, quotes | Later |
-| Bookmarks | Links with tags, folders, search | Browser extension, read-later, previews | Later |
-| Hobbies | Track any hobby, log sessions, streaks | Goals, progress photos, practice plans | Later |
-| Habits | Daily habits, streaks, check-ins | Stats, linked to hobbies | Later |
-| Notes and journal | Quick notes, daily journal, mood | Templates, gratitude log | Later |
-| Goals | Yearly and monthly goals broken into tasks | Progress dashboard | Later |
-| Health and fitness | Workouts, water, sleep, weight | Phone health sync | Maybe |
-| Meals and groceries | Meal plan, grocery list, recipes | Pantry tracking | Maybe |
-| Learning and courses | Courses, progress, certificates | Flashcards | Maybe |
-| Subscriptions | Recurring subscriptions, renewal dates | Cancel reminders | Maybe (inside Finances) |
-| Documents vault | IDs, warranties, insurance with expiry reminders | Encryption, OCR | Maybe |
-| Contacts and birthdays | Birthdays, anniversaries, gift ideas | Relationship notes | Maybe |
-| Travel | Trip plans, packing lists, itinerary | Expense link to Finances | Maybe |
-| Media watchlist | Movies, shows, games | Ratings | Maybe |
-| Passwords | — | — | Drop (use a password manager) |
+| Module                 | Core features                                                     | Later features                                                  | Plan                          |
+| ---------------------- | ----------------------------------------------------------------- | --------------------------------------------------------------- | ----------------------------- |
+| Todos                  | Tasks, due dates, priorities, projects, recurring tasks, subtasks | Kanban, natural-language entry, Pomodoro                        | V1                            |
+| Schedule               | Day, week, month views, events, tasks on time slots               | Calendar sync, time blocking                                    | V1                            |
+| Alarms and reminders   | Reminders on tasks and events, recurring alarms, snooze           | Location reminders, smart wake-up                               | V1                            |
+| Finances               | Expenses, income, categories, budget, recurring bills             | Statement import, savings goals, investments, EMIs, split bills | Second                        |
+| Books and reading      | Library, page progress, notes and highlights                      | Yearly goal, ISBN scan, quotes                                  | Later                         |
+| Bookmarks              | Links with tags, folders, search                                  | Browser extension, read-later, previews                         | Later                         |
+| Hobbies                | Track any hobby, log sessions, streaks                            | Goals, progress photos, practice plans                          | Later                         |
+| Habits                 | Daily habits, streaks, check-ins                                  | Stats, linked to hobbies                                        | Later                         |
+| Notes and journal      | Quick notes, daily journal, mood                                  | Templates, gratitude log                                        | Later                         |
+| Goals                  | Yearly and monthly goals broken into tasks                        | Progress dashboard                                              | Later                         |
+| Health and fitness     | Workouts, water, sleep, weight                                    | Phone health sync                                               | Maybe                         |
+| Meals and groceries    | Meal plan, grocery list, recipes                                  | Pantry tracking                                                 | Maybe                         |
+| Learning and courses   | Courses, progress, certificates                                   | Flashcards                                                      | Maybe                         |
+| Subscriptions          | Recurring subscriptions, renewal dates                            | Cancel reminders                                                | Maybe (inside Finances)       |
+| Documents vault        | IDs, warranties, insurance with expiry reminders                  | Encryption, OCR                                                 | Maybe                         |
+| Contacts and birthdays | Birthdays, anniversaries, gift ideas                              | Relationship notes                                              | Maybe                         |
+| Travel                 | Trip plans, packing lists, itinerary                              | Expense link to Finances                                        | Maybe                         |
+| Media watchlist        | Movies, shows, games                                              | Ratings                                                         | Maybe                         |
+| Passwords              | —                                                                 | —                                                               | Drop (use a password manager) |
 
 ## Cross-module features
 
