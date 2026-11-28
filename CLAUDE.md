@@ -23,6 +23,8 @@ KEEL is a personal all-in-one life app: todos, schedule, reminders and alarms fi
 
 ## Folder layout
 
+Repository and folder name: KEEL2 (the app itself is named KEEL).
+
 ```
 apps/web        React + Vite web app (version one)
 apps/android    Capacitor Android app (later)

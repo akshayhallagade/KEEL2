@@ -84,7 +84,7 @@ Money is an **integer in minor units plus a currency code** (49900 + INR = ₹49
 
 ## Project folder
 
-`F:\Important\Akshay's important\Projects\KEEL`, one monorepo: `apps/web`, `apps/android`, `packages/core`, `packages/ui`, `backend/supabase`, `backend/api`, `brand/logo`, `design`, `docs`. Inside `apps/web/src`, code is grouped by module.
+`F:\Important\Akshay's important\Projects\KEEL2`, one monorepo: `apps/web`, `apps/android`, `packages/core`, `packages/ui`, `backend/supabase`, `backend/api`, `brand/logo`, `design`, `docs`. Inside `apps/web/src`, code is grouped by module.
 
 ## Version one build order
 
