@@ -1,0 +1,4 @@
+{
+  // Let the "KEEL: Open terminals" task in tasks.json run when this folder opens.
+  "task.allowAutomaticTasks": "on"
+}

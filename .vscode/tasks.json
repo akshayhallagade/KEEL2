@@ -1,0 +1,74 @@
+{
+  // Opens one PowerShell terminal per important KEEL folder when this folder is opened in VS Code.
+  // Each terminal is a normal interactive shell; nothing is started automatically.
+  // To re-open them later: Ctrl+Shift+P -> "Tasks: Run Task" -> "KEEL: Open terminals".
+  "version": "2.0.0",
+  "options": {
+    "shell": { "executable": "powershell.exe" }
+  },
+  "tasks": [
+    {
+      "label": "KEEL: Open terminals",
+      "dependsOn": [
+        "Root",
+        "Web",
+        "Android",
+        "Supabase",
+        "API"
+      ],
+      "dependsOrder": "parallel",
+      "problemMatcher": [],
+      "runOptions": { "runOn": "folderOpen" }
+    },
+    {
+      "label": "Root",
+      "type": "process",
+      "command": "powershell.exe",
+      "args": ["-NoLogo", "-NoExit"],
+      "options": { "cwd": "${workspaceFolder}" },
+      "isBackground": true,
+      "problemMatcher": [],
+      "presentation": { "panel": "dedicated", "reveal": "always", "focus": true, "showReuseMessage": false, "echo": false }
+    },
+    {
+      "label": "Web",
+      "type": "process",
+      "command": "powershell.exe",
+      "args": ["-NoLogo", "-NoExit"],
+      "options": { "cwd": "${workspaceFolder}/apps/web" },
+      "isBackground": true,
+      "problemMatcher": [],
+      "presentation": { "panel": "dedicated", "reveal": "silent", "showReuseMessage": false, "echo": false }
+    },
+    {
+      "label": "Android",
+      "type": "process",
+      "command": "powershell.exe",
+      "args": ["-NoLogo", "-NoExit"],
+      "options": { "cwd": "${workspaceFolder}/apps/android" },
+      "isBackground": true,
+      "problemMatcher": [],
+      "presentation": { "panel": "dedicated", "reveal": "silent", "showReuseMessage": false, "echo": false }
+    },
+    {
+      "label": "Supabase",
+      "type": "process",
+      "command": "powershell.exe",
+      "args": ["-NoLogo", "-NoExit"],
+      "options": { "cwd": "${workspaceFolder}/backend/supabase" },
+      "isBackground": true,
+      "problemMatcher": [],
+      "presentation": { "panel": "dedicated", "reveal": "silent", "showReuseMessage": false, "echo": false }
+    },
+    {
+      "label": "API",
+      "type": "process",
+      "command": "powershell.exe",
+      "args": ["-NoLogo", "-NoExit"],
+      "options": { "cwd": "${workspaceFolder}/backend/api" },
+      "isBackground": true,
+      "problemMatcher": [],
+      "presentation": { "panel": "dedicated", "reveal": "silent", "showReuseMessage": false, "echo": false }
+    }
+  ]
+}
