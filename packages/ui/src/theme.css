@@ -1,0 +1,80 @@
+/*
+ * Tailwind v4 theme: maps the Calm tokens to utilities (bg-surface, text-ink, border-line,
+ * rounded-card, font-display, text-page-title ...). Import after `tailwindcss`.
+ */
+@import './tokens.css';
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-divider: var(--divider);
+  --color-control-border: var(--control-border);
+  --color-accent: var(--accent);
+  --color-accent-strong: var(--accent-strong);
+  --color-accent-soft: var(--accent-soft);
+  --color-success: var(--success);
+  --color-warning: var(--warning);
+  --color-danger: var(--danger);
+  --color-on-accent: var(--on-accent);
+  --color-priority-high-bg: var(--priority-high-bg);
+  --color-priority-high-fg: var(--priority-high-fg);
+  --color-priority-medium-bg: var(--priority-medium-bg);
+  --color-priority-medium-fg: var(--priority-medium-fg);
+  --color-priority-low-bg: var(--priority-low-bg);
+  --color-priority-low-fg: var(--priority-low-fg);
+
+  --font-sans: var(--font-sans);
+  --font-display: var(--font-display);
+
+  --radius-control: var(--radius-control);
+  --radius-input: var(--radius-input);
+  --radius-card: var(--radius-card);
+  --radius-pill: var(--radius-pill);
+
+  --spacing-sidebar: var(--sidebar-width);
+}
+
+@theme {
+  /* Type scale: Display 34/600, Page title 30/600, Card title 17/600, Body 14, Label 13, Meta 12 */
+  --text-display: 34px;
+  --text-display--line-height: 1.15;
+  --text-page-title: 30px;
+  --text-page-title--line-height: 1.2;
+  --text-card-title: 17px;
+  --text-card-title--line-height: 1.35;
+  --text-body: 14px;
+  --text-body--line-height: 1.5;
+  --text-label: 13px;
+  --text-label--line-height: 1.4;
+  --text-meta: 12px;
+  --text-meta--line-height: 1.4;
+}
+
+@layer base {
+  html {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--font-sans);
+    font-size: 14px;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  body {
+    margin: 0;
+    background: var(--bg);
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+}

@@ -1,0 +1,112 @@
+/*
+ * KEEL Calm design tokens. Source of truth: docs/03-design-system.md.
+ * Light by default. Dark follows the OS unless <html data-theme="light|dark"> forces one.
+ */
+:root {
+  color-scheme: light;
+
+  /* Color */
+  --bg: #f7f8fa;
+  --surface: #ffffff;
+  --ink: #14213d;
+  --muted: #5b6577;
+  --line: #e3e7ee;
+  --divider: #eef1f5;
+  --control-border: #d5dbe5;
+  --accent: #2f6feb;
+  --accent-strong: #1f4fb0;
+  --accent-soft: #eaf1fe;
+  --success: #1e8e5a;
+  --warning: #b26a00;
+  --danger: #c93b3b;
+  --on-accent: #ffffff;
+
+  /* Priority and category pills (light values from the design doc) */
+  --priority-high-bg: #fdecec;
+  --priority-high-fg: #a12f2f;
+  --priority-medium-bg: #fff4e0;
+  --priority-medium-fg: #8a5200;
+  --priority-low-bg: #eef1f5;
+  --priority-low-fg: #5b6577;
+  --category-personal-bg: #e6f5ee;
+  --category-personal-fg: #17704a;
+
+  /* Logo mark (Calm: ink tile, white strokes, accent dot) */
+  --mark-tile: #14213d;
+  --mark-stroke: #ffffff;
+  --mark-dot: #2f6feb;
+
+  /* Type */
+  --font-sans: 'Inter Variable', Inter, system-ui, sans-serif;
+  --font-display: 'Space Grotesk Variable', 'Space Grotesk', system-ui, sans-serif;
+
+  /* Shape */
+  --radius-control: 8px;
+  --radius-input: 10px;
+  --radius-card: 12px;
+  --radius-pill: 99px;
+
+  /* Layout */
+  --sidebar-width: 220px;
+}
+
+/* Dark pairs. Priority/category dark values are proposed (not yet in the design doc). */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    color-scheme: dark;
+    --bg: #0e1320;
+    --surface: #161c2c;
+    --ink: #e6eaf2;
+    --muted: #98a2b5;
+    --line: #253049;
+    --divider: #1e2639;
+    --control-border: #2c3854;
+    --accent: #5b8def;
+    --accent-strong: #8fb1f5;
+    --accent-soft: #1b2846;
+    --success: #4cc38a;
+    --warning: #f0b357;
+    --danger: #f07a7a;
+    --on-accent: #0e1320;
+    --priority-high-bg: #3a1f26;
+    --priority-high-fg: #f5a3a3;
+    --priority-medium-bg: #3a2c14;
+    --priority-medium-fg: #f0c47a;
+    --priority-low-bg: #1e2639;
+    --priority-low-fg: #98a2b5;
+    --category-personal-bg: #15322a;
+    --category-personal-fg: #7fd8ac;
+    --mark-tile: #e6eaf2;
+    --mark-stroke: #14213d;
+    --mark-dot: #2f6feb;
+  }
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --bg: #0e1320;
+  --surface: #161c2c;
+  --ink: #e6eaf2;
+  --muted: #98a2b5;
+  --line: #253049;
+  --divider: #1e2639;
+  --control-border: #2c3854;
+  --accent: #5b8def;
+  --accent-strong: #8fb1f5;
+  --accent-soft: #1b2846;
+  --success: #4cc38a;
+  --warning: #f0b357;
+  --danger: #f07a7a;
+  --on-accent: #0e1320;
+  --priority-high-bg: #3a1f26;
+  --priority-high-fg: #f5a3a3;
+  --priority-medium-bg: #3a2c14;
+  --priority-medium-fg: #f0c47a;
+  --priority-low-bg: #1e2639;
+  --priority-low-fg: #98a2b5;
+  --category-personal-bg: #15322a;
+  --category-personal-fg: #7fd8ac;
+  --mark-tile: #e6eaf2;
+  --mark-stroke: #14213d;
+  --mark-dot: #2f6feb;
+}

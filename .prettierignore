@@ -1,0 +1,8 @@
+node_modules
+dist
+dev-dist
+coverage
+pnpm-lock.yaml
+brand
+apps/web/public
+docs
