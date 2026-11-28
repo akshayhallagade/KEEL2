@@ -11,3 +11,6 @@ playwright-report/
 test-results/
 apps/android/app/build/
 dev-dist/
+
+# graphify knowledge graph output
+graphify-out/
